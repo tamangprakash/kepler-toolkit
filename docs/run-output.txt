@@ -1,0 +1,26 @@
+tol=1e-06: max iterations=14, bisections=5887
+tol=1e-09: max iterations=15, bisections=5887
+tol=1e-12: max iterations=15, bisections=5887
+rk4: N=640, position error/a=1.01571e-08, energy drift=7.85252e-10, angular momentum drift=3.97777e-11
+RK4 observed order (last four grids): 4.244320
+dop853: N=640, position error/a=7.20852e-15, energy drift=4.0313e-15, angular momentum drift=1.4116e-15
+parameter [AU, dimensionless, rad, day]: truth / fit / Jacobian SD / bootstrap SD
+a: 1.2 / 1.199993 / 0.0001504139 / 0.0001395401
+e: 0.35 / 0.3499407 / 0.0003417714 / 0.000322522
+omega: 0.6 / 0.6011727 / 0.001003953 / 0.001004592
+T0: 12 / 12.08448 / 0.09666583 / 0.0851103
+coordinate residual RMS / AU: 0.0052779
+Noise levels (AU), parameter RMSE [AU, e, rad, day]:
+0.001: 2.22227e-05, 8.64683e-05, 0.000220656, 0.0175275
+0.003: 6.66743e-05, 0.000259362, 0.000662142, 0.0525984
+0.01: 0.00022232, 0.000864045, 0.00220917, 0.175514
+0.03: 0.000667582, 0.00258788, 0.00664505, 0.528141
+Solar-system log slope: 1.49780812 (theory 1.5)
+Solar-system log slope: 1.49780812 (theory 1.5)
+Rows kept: 1204/1204
+Archive CSV: nasa_snapshot_2026-12-22.csv, n=1204; fitted/theory coefficient=0.98752994
+RMS fractional theory residual=0.122234; median=-0.000531813
+Largest absolute fractional departures (not removed):
+  K2-413 b: +147.733%
+  EPIC 201841433 b: +143.783%
+  K2-273 b: +136.501%
